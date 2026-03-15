@@ -1,0 +1,42 @@
+[
+  {
+    "customer_id": "cust_001",
+    "datetime": "2024-01-15 10:00 AM",
+    "service_type": "iPhone Email Setup",
+    "prep_notes": "Customer reports Gmail not syncing on iPhone 14 Pro. Needs app-specific password configuration.",
+    "duration": "30 minutes",
+    "technician": "Mike"
+  },
+  {
+    "customer_id": "cust_002", 
+    "datetime": "2024-01-15 2:30 PM",
+    "service_type": "iPhone Performance Optimization",
+    "prep_notes": "iPhone 13 running slowly. Check storage, background apps, and iOS version.",
+    "duration": "45 minutes", 
+    "technician": "Sarah"
+  },
+  {
+    "customer_id": "cust_003",
+    "datetime": "2024-01-16 11:15 AM", 
+    "service_type": "New iPhone Setup",
+    "prep_notes": "Recently purchased iPhone 15. Help transfer data and set up email accounts.",
+    "duration": "60 minutes",
+    "technician": "David"
+  },
+  {
+    "customer_id": "cust_004",
+    "datetime": "2024-01-16 3:00 PM",
+    "service_type": "Storage Management",
+    "prep_notes": "iPhone 12 Pro Max constantly full. Need to optimize photos and app data.",
+    "duration": "30 minutes",
+    "technician": "Mike"
+  },
+  {
+    "customer_id": "cust_005",
+    "datetime": "2024-01-17 9:30 AM",
+    "service_type": "WiFi Troubleshooting",
+    "prep_notes": "iPhone 14 WiFi keeps disconnecting. May need network settings reset.",
+    "duration": "45 minutes",
+    "technician": "Sarah"
+  }
+]

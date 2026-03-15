@@ -1,0 +1,57 @@
+[
+  {
+    "scenario": "iPhone Gmail not receiving emails",
+    "customer_utterances": [
+      "Hi, my iPhone isn't getting my Gmail anymore. It was working yesterday but nothing's coming through today.",
+      "I can send emails just fine, but I'm not receiving anything new. My husband sent me a test email an hour ago and I still don't see it.",
+      "I already tried turning airplane mode on and off. I have an iPhone 14 Pro with the latest updates.",
+      "The mail app shows 'Updated just now' but there are no new emails, even though I know people have sent me things."
+    ],
+    "expected_guidance": "Check SMTP/IMAP settings, verify app passwords, test with cellular data",
+    "issue_type": "email_receiving"
+  },
+  {
+    "scenario": "iPhone email authentication failure",
+    "customer_utterances": [
+      "My iPhone keeps asking me to enter my email password over and over again, even though I know it's correct.",
+      "Every time I open the Mail app, it says 'Cannot Get Mail' and asks for my password again.",
+      "I changed my Gmail password last week and updated it on my phone, but it's still not working.",
+      "I can log into Gmail on my computer just fine with the same password."
+    ],
+    "expected_guidance": "Set up app-specific password, check two-factor authentication settings",
+    "issue_type": "authentication"
+  },
+  {
+    "scenario": "Business email SMTP configuration",
+    "customer_utterances": [
+      "I need help setting up my work email on my iPhone. IT gave me some server settings but I can't get it to work.",
+      "I have the SMTP server address and port number, but when I try to send a test email it fails.",
+      "The incoming mail works fine - I can see all my work emails. But when I try to reply or send new ones, it gives an error.",
+      "My company uses Exchange server and requires specific security settings."
+    ],
+    "expected_guidance": "Configure SMTP authentication, verify port settings and SSL/TLS",
+    "issue_type": "smtp_setup"
+  },
+  {
+    "scenario": "iPhone email delayed delivery",
+    "customer_utterances": [
+      "My emails are showing up on my iPhone really late, like hours after they were sent to me.",
+      "I get notifications on my computer right away, but my phone doesn't get the same email until much later.",
+      "This is really frustrating because I need to respond to urgent business emails quickly.",
+      "I've tried refreshing the mail app manually but it doesn't help."
+    ],
+    "expected_guidance": "Check fetch settings, verify background app refresh, test push vs fetch",
+    "issue_type": "email_delay"
+  },
+  {
+    "scenario": "Multiple email accounts sync issue",
+    "customer_utterances": [
+      "I have three different email accounts on my iPhone and they're all acting weird now.",
+      "My personal Gmail works fine, but my work Exchange account and my iCloud mail are both having problems.",
+      "Some emails show up in one account but not the others, even though they should all be separate.",
+      "I think something got messed up when I updated to the new iOS version last week."
+    ],
+    "expected_guidance": "Reset mail accounts, check individual account settings, verify iOS mail bug status",
+    "issue_type": "multiple_accounts"
+  }
+]

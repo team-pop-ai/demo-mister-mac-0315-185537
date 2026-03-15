@@ -1,0 +1,66 @@
+[
+  {
+    "issue_type": "email_receiving",
+    "steps": [
+      "Go to Settings > Mail > Accounts",
+      "Select the affected email account",
+      "Tap Account > Advanced",
+      "Verify IMAP settings: server, port, SSL",
+      "Check 'Use SSL' is enabled",
+      "Test with cellular data instead of WiFi"
+    ],
+    "official_source": "Apple Support Document HT201320",
+    "common_fixes": ["Reset network settings", "Delete and re-add account", "Check app-specific passwords"]
+  },
+  {
+    "issue_type": "authentication",
+    "steps": [
+      "For Gmail: Generate app-specific password in Google Account settings",
+      "Go to Settings > Mail > Accounts > Gmail",
+      "Replace regular password with app-specific password",
+      "Ensure 2FA is properly configured",
+      "Verify account security settings in Gmail web interface"
+    ],
+    "official_source": "Apple Support Document HT204397",
+    "common_fixes": ["Use app passwords instead of account password", "Disable/re-enable 2FA", "Clear keychain entries"]
+  },
+  {
+    "issue_type": "smtp_setup", 
+    "steps": [
+      "Settings > Mail > Accounts > Add Account > Other",
+      "Enter SMTP server details provided by IT",
+      "Common ports: 587 (TLS), 465 (SSL), 25 (unsecured)",
+      "Enable 'Use SSL' or 'Use TLS' as required",
+      "Test with 'Send a test email' option",
+      "Verify authentication method (password vs OAuth)"
+    ],
+    "official_source": "Apple Support Document HT202304",
+    "common_fixes": ["Verify port and security protocol", "Check firewall restrictions", "Use OAuth when available"]
+  },
+  {
+    "issue_type": "email_delay",
+    "steps": [
+      "Settings > Mail > Accounts > Fetch New Data",
+      "Select 'Push' for supported accounts",
+      "Set fetch schedule to 'Every 15 minutes' or 'Manually'",
+      "Settings > General > Background App Refresh > Mail (ensure enabled)",
+      "Check cellular data usage for Mail app",
+      "Force close and restart Mail app"
+    ],
+    "official_source": "Apple Support Document HT203007", 
+    "common_fixes": ["Switch from Fetch to Push", "Reset network settings", "Check data restrictions"]
+  },
+  {
+    "issue_type": "multiple_accounts",
+    "steps": [
+      "Settings > Mail > Accounts - verify each account separately",
+      "Check for conflicting account settings",
+      "Ensure unique SMTP settings for each account",
+      "Test each account individually by disabling others",
+      "Review default account settings",
+      "Check for iOS Mail app known issues"
+    ],
+    "official_source": "Apple Support Document HT201320",
+    "common_fixes": ["Remove and re-add all accounts", "Update to latest iOS", "Reset all settings"]
+  }
+]

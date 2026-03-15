@@ -1,0 +1,73 @@
+[
+  {
+    "id": "cust_001",
+    "name": "Sarah Johnson",
+    "phone": "(555) 123-4567",
+    "devices": [
+      {"model": "iPhone 14 Pro", "purchase_date": "2023-01-15", "issues": ["email sync", "battery drain"]},
+      {"model": "MacBook Air M2", "purchase_date": "2023-03-10", "issues": []}
+    ],
+    "recent_issues": "Email not syncing, battery draining faster than usual",
+    "history": [
+      {"date": "2024-01-10", "issue": "iPhone email configuration", "resolution": "Fixed SMTP settings"},
+      {"date": "2023-11-22", "issue": "Screen replacement", "resolution": "Completed repair"}
+    ],
+    "last_visit": "January 10, 2024"
+  },
+  {
+    "id": "cust_002", 
+    "name": "Michael Chen",
+    "phone": "(555) 234-5678",
+    "devices": [
+      {"model": "iPhone 13", "purchase_date": "2022-09-20", "issues": ["slow performance"]},
+      {"model": "iPad Pro", "purchase_date": "2023-05-15", "issues": ["charging issues"]}
+    ],
+    "recent_issues": "iPhone running slowly, iPad not charging properly",
+    "history": [
+      {"date": "2024-01-05", "issue": "iOS update assistance", "resolution": "Updated to latest iOS"},
+      {"date": "2023-12-18", "issue": "App crashes", "resolution": "Reset settings"}
+    ],
+    "last_visit": "January 5, 2024"
+  },
+  {
+    "id": "cust_003",
+    "name": "Emily Rodriguez", 
+    "phone": "(555) 345-6789",
+    "devices": [
+      {"model": "iPhone 15", "purchase_date": "2023-12-01", "issues": ["email authentication"]},
+      {"model": "Apple Watch Series 9", "purchase_date": "2023-12-01", "issues": []}
+    ],
+    "recent_issues": "Gmail keeps asking for password on new iPhone",
+    "history": [
+      {"date": "2024-01-12", "issue": "Email setup", "resolution": "Configured app-specific passwords"}
+    ],
+    "last_visit": "January 12, 2024"
+  },
+  {
+    "id": "cust_004",
+    "name": "David Wilson",
+    "phone": "(555) 456-7890", 
+    "devices": [
+      {"model": "iPhone 12 Pro Max", "purchase_date": "2021-11-10", "issues": ["storage full", "email delays"]}
+    ],
+    "recent_issues": "Emails arriving hours late, iPhone storage constantly full",
+    "history": [
+      {"date": "2023-12-28", "issue": "Storage optimization", "resolution": "Cleared cache and photos"}
+    ],
+    "last_visit": "December 28, 2023"
+  },
+  {
+    "id": "cust_005",
+    "name": "Lisa Thompson",
+    "phone": "(555) 567-8901",
+    "devices": [
+      {"model": "iPhone 14", "purchase_date": "2023-08-15", "issues": ["WiFi connectivity"]},
+      {"model": "MacBook Pro 16", "purchase_date": "2022-06-20", "issues": ["sync issues"]}
+    ],
+    "recent_issues": "iPhone WiFi keeps disconnecting, emails not syncing between devices",
+    "history": [
+      {"date": "2024-01-08", "issue": "Network troubleshooting", "resolution": "Reset network settings"}
+    ],
+    "last_visit": "January 8, 2024"
+  }
+]

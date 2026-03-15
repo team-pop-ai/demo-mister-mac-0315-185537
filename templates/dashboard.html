@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mister Mac Support Copilot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header class="header">
+            <h1>🍎 Mister Mac Support Copilot — Live Call Assistant</h1>
+            <div class="call-status">
+                <span id="call-status">Ready for Call</span>
+                <button id="start-call-btn" class="btn-primary">Start Call Simulation</button>
+            </div>
+        </header>
+
+        <div class="main-layout">
+            <div class="left-panel">
+                <div class="panel-card">
+                    <h3>Customer Context</h3>
+                    <div id="customer-info">
+                        <p><strong>Name:</strong> <span id="customer-name">Select customer...</span></p>
+                        <p><strong>Phone:</strong> <span id="customer-phone">-</span></p>
+                        <p><strong>Devices:</strong> <span id="customer-devices">-</span></p>
+                        <p><strong>Recent Issues:</strong> <span id="recent-issues">-</span></p>
+                        <p><strong>Last Visit:</strong> <span id="last-visit">-</span></p>
+                    </div>
+                </div>
+
+                <div class="panel-card">
+                    <h3>Quick Customer Select</h3>
+                    <select id="customer-select">
+                        <option value="">Choose customer...</option>
+                        {% for customer in customers %}
+                        <option value="{{ customer.id }}">{{ customer.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="center-panel">
+                <div class="panel-card">
+                    <h3>Live Conversation Transcript</h3>
+                    <div id="conversation-display">
+                        <p class="transcript-help">Click "Start Call Simulation" to begin...</p>
+                    </div>
+                    <div class="conversation-controls">
+                        <button id="simulate-customer" class="btn-secondary" disabled>Simulate Customer Response</button>
+                        <button id="screen-share-btn" class="btn-secondary" disabled>Analyze Screen Share</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="panel-card">
+                    <h3>AI Guidance</h3>
+                    <div id="ai-guidance">
+                        <p class="guidance-help">AI guidance will appear here during the call...</p>
+                    </div>
+                </div>
+
+                <div class="panel-card">
+                    <h3>Quick Actions</h3>
+                    <div class="quick-actions">
+                        <button class="btn-secondary" disabled>Escalate to Senior</button>
+                        <button class="btn-secondary" disabled>Mark Resolved</button>
+                        <button class="btn-secondary" disabled>Add Notes</button>
+                        <button class="btn-secondary" disabled>Schedule Follow-up</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
